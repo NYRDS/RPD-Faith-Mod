@@ -17,7 +17,7 @@ NYRDS.
 
 ```bash
 bash ../../mod_compat_sweep.sh
-TARGETS=faith bash /path/to/remixed-dungeon/tools/mod_levels_test.sh
+TARGETS=Faith bash /path/to/remixed-dungeon/tools/mod_levels_test.sh
 ```
 
 The start floor (`lev00m`, the campfire hub) is exitless — game-state probes
